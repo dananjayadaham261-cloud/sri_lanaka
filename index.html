@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Sri Lanka</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  
+  <style>
+    .carousel-item img {
+      height: 450px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Explore Sri Lanka</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="culture.html">Culture & Heritage</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header id="home" class="hero d-flex align-items-center text-white">
+  <div class="container text-center">
+    <h1 class="display-5 fw-bold">Explore Sri Lanka</h1>
+    <p class="lead">A tropical island of rich culture, ancient history, and breathtaking landscapes.</p>
+    <div class="d-flex justify-content-center gap-2">
+      <a class="btn btn-primary btn-lg" href="destinations.html">View Destinations</a>
+      <a class="btn btn-outline-light btn-lg" href="contact.html">Plan a Visit</a>
+    </div>
+  </div>
+</header>
+
+<style>
+  .hero {
+  background-color: #073007; /* Change this to any color you like */
+  height: 50vh;
+  
+}
+</style>
+
+
+<!-- Highlights -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="mb-4">Top Highlights</h2>
+
+    <div id="topCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded-3 shadow-sm">
+
+        <!-- Sigiriya HD -->
+        <div class="carousel-item active">
+          <img src="https://www.lovesrilanka.org/wp-content/uploads/2020/04/Sigiriya-Rock-Fortress-1920.jpg?w=2400&q=100&auto=format" class="d-block w-100" alt="Sigiriya Rock Fortress">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Sigiriya Rock Fortress</h5>
+            <p>Ancient rock fortress & UNESCO site.</p>
+          </div>
+        </div>
+
+        <!-- Ella Nine Arch Bridge HD -->
+        <div class="carousel-item">
+          <img src="https://www.lovesrilanka.org/wp-content/uploads/2020/04/LS_NineArches__Desktop_1920x700.jpg?w=2400&q=100&auto=format" class="d-block w-100" alt="Ella">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Ella & Nine Arch Bridge</h5>
+            <p>Lush tea-country vistas and iconic walks.</p>
+          </div>
+        </div>
+
+        <!-- Galle Fort HD -->
+        <div class="carousel-item">
+          <img src="https://www.talesofceylon.com/wp-content/uploads/2019/10/Galle-Fort-attraction_1920x700.jpg?w=2400&q=100&auto=format" class="d-block w-100" alt="Galle Fort">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Galle Dutch Fort</h5>
+            <p>Colonial charm, coastal cafes, historic walls.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#topCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#topCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Quick Nav -->
+<section class="py-4 bg-light">
+  <div class="container">
+    <div class="row g-3 text-center">
+      <div class="col-md-3">
+        <a class="card p-3 h-100 text-decoration-none text-dark" href="destinations.html#national-parks">
+          <h5>Wildlife</h5>
+          <p class="mb-0">Yala, Sinharaja</p>
+        </a>
+      </div>
+      <div class="col-md-3">
+        <a class="card p-3 h-100 text-decoration-none text-dark" href="destinations.html#beaches">
+          <h5>Beaches</h5>
+          <p class="mb-0">Mirissa, Bentota</p>
+        </a>
+      </div>
+      <div class="col-md-3">
+        <a class="card p-3 h-100 text-decoration-none text-dark" href="culture.html">
+          <h5>Culture</h5>
+          <p class="mb-0">Festivals, Food</p>
+        </a>
+      </div>
+      <div class="col-md-3">
+        <a class="card p-3 h-100 text-decoration-none text-dark" href="contact.html">
+          <h5>Plan</h5>
+          <p class="mb-0">Routes & Transport</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 bg-dark text-white mt-5">
+  <div class="container text-center small">
+    &copy; Explore Sri Lanka — Example site. Images: Unsplash & public domain.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
